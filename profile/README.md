@@ -5,7 +5,7 @@
 <h2 align="center">Every AI agent deserves its own computer.</h2>
 
 <p align="center">
-  <a href="https://useless-os.github.io/#demo"><strong>Try the demo</strong></a> &nbsp;·&nbsp;
+  <a href="https://useless-os.github.io/#demo"><strong>Try a sample task</strong></a> &nbsp;·&nbsp;
   <a href="https://github.com/rpgeeganage/useless_os"><strong>Source code</strong></a> &nbsp;·&nbsp;
   <a href="https://github.com/rpgeeganage/useless_os/blob/main/docs/INDEX.md">Documentation</a> &nbsp;·&nbsp;
   <a href="https://github.com/rpgeeganage/useless_os/releases/latest">Downloads</a>
@@ -20,6 +20,8 @@ Keep the computer’s storage and your agent can reconnect to its files tomorrow
 A camera disconnects during a test. Five minutes later the test stops. Would you replace the camera?
 
 [Try the guided console](https://useless-os.github.io/#demo) and check the log. Try the second run to see when the only honest answer is “unknown.” The demo uses the device’s Talk and Files views with scripted responses and public test data.
+
+[Compare the two paths](https://useless-os.github.io/#paths) for the same log. With direct tools, your agent gets the file contents. With delegation, it asks the resident agent to investigate and report back.
 
 ### Get your first computer running
 
