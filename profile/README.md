@@ -11,19 +11,21 @@
   <a href="https://github.com/rpgeeganage/useless_os/releases/latest">Downloads</a>
 </p>
 
-Useless OS gives your agent a Debian computer that remembers its work. Leave a job running in the lab, close your laptop and come back for the report. You choose the hardware, the model and what each caller can do.
+**Useless OS is agent-native.** Your agent can use the [setup skill](https://github.com/rpgeeganage/useless_os/blob/v0.1.2/SKILL.md) to build a local Docker computer or connect to an existing one. You approve the pairing. The agent verifies its workspace by writing a file and reading it back.
+
+Keep the computer’s storage and your agent can reconnect to its files tomorrow. Core runs direct tools without a model. For reasoning, configure a remote provider or build the Local image.
 
 ### The dog sleeps. The machine remembers.
 
 A camera disconnects during a test. Five minutes later the test stops. Would you replace the camera?
 
-[Open the interactive lab](https://useless-os.github.io/#demo) and check the log. Try the second run to see when the only honest answer is “unknown.” The examples run in your browser.
+[Try the guided console](https://useless-os.github.io/#demo) and check the log. Try the second run to see when the only honest answer is “unknown.” The demo uses the device’s Talk and Files views with scripted responses and public test data.
 
 ### Get your first computer running
 
 | Start with | What you can do |
 | --- | --- |
-| [Give your agent the setup skill](https://github.com/rpgeeganage/useless_os/blob/main/SKILL.md) | Have it plan a device, request its own workspace and verify access after you approve. |
+| [Get the v0.1.2 setup guide](https://github.com/rpgeeganage/useless_os/blob/v0.1.2/docs/AGENT_SETUP.md) | Use a reviewed checkout with Python 3.12+ on macOS or Linux. Pairing requires a compatible device. For v0.1.1, use [local enrollment](https://github.com/rpgeeganage/useless_os/blob/v0.1.1/docs/LEARN.md#2-initial-passphrases). |
 | [Run Core in Docker](https://github.com/rpgeeganage/useless_os/blob/main/docs/DOCKER.md#build-core) | Try direct actions without downloading a model. |
 | [Connect another agent](https://github.com/rpgeeganage/useless_os/blob/main/docs/LEARN.md#6-call-the-device-as-an-external-agent) | Read a file directly with A2C or delegate an investigation through A2A. |
 | [Check the work](https://github.com/rpgeeganage/useless_os/blob/main/docs/ONLINE_EVAL.md) | Compare completed requests with verified results. Collection is opt-in. |
