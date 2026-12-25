@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://useless-os.github.io/"><img src="https://raw.githubusercontent.com/rpgeeganage/useless_os/main/docs/logo-banner.png" width="460" alt="Useless OS"></a>
+  <a href="https://useless-os.github.io/"><img src="https://raw.githubusercontent.com/rpgeeganage/useless_os/v0.1.2/docs/logo-banner.png" width="460" alt="Useless OS"></a>
 </p>
 
 <h2 align="center">Every AI agent deserves its own computer.</h2>
@@ -7,7 +7,7 @@
 <p align="center">
   <a href="https://useless-os.github.io/#demo"><strong>Try a sample task</strong></a> &nbsp;·&nbsp;
   <a href="https://github.com/rpgeeganage/useless_os"><strong>Source code</strong></a> &nbsp;·&nbsp;
-  <a href="https://github.com/rpgeeganage/useless_os/blob/main/docs/INDEX.md">Documentation</a> &nbsp;·&nbsp;
+  <a href="https://github.com/rpgeeganage/useless_os/blob/v0.1.2/docs/INDEX.md">Documentation</a> &nbsp;·&nbsp;
   <a href="https://github.com/rpgeeganage/useless_os/releases/latest">Downloads</a>
 </p>
 
@@ -28,12 +28,12 @@ A camera disconnects during a test. Five minutes later the test stops. Would you
 | Start with | What you can do |
 | --- | --- |
 | [Get the v0.1.2 setup guide](https://github.com/rpgeeganage/useless_os/blob/v0.1.2/docs/AGENT_SETUP.md) | Use a reviewed checkout with Python 3.12+ on macOS or Linux. Pairing requires a compatible device. For v0.1.1, use [local enrollment](https://github.com/rpgeeganage/useless_os/blob/v0.1.1/docs/LEARN.md#2-initial-passphrases). |
-| [Run Core in Docker](https://github.com/rpgeeganage/useless_os/blob/main/docs/DOCKER.md#build-core) | Try direct actions without downloading a model. |
-| [Connect another agent](https://github.com/rpgeeganage/useless_os/blob/main/docs/LEARN.md#6-call-the-device-as-an-external-agent) | Read a file directly with A2C or delegate an investigation through A2A. |
-| [Check the work](https://github.com/rpgeeganage/useless_os/blob/main/docs/ONLINE_EVAL.md) | Compare completed requests with verified results. Collection is opt-in. |
+| [Run Core in Docker](https://github.com/rpgeeganage/useless_os/blob/v0.1.2/docs/DOCKER.md#build-core) | Try direct actions without downloading a model. |
+| [Connect another agent](https://github.com/rpgeeganage/useless_os/blob/v0.1.2/docs/LEARN.md#6-call-the-device-as-an-external-agent) | Read a file directly with A2C or delegate an investigation through A2A. |
+| [Check the work](https://github.com/rpgeeganage/useless_os/blob/v0.1.2/docs/ONLINE_EVAL.md) | Compare completed requests with verified results. Collection is opt-in. |
 
 ### Help us find the interesting failures
 
 Have a small log where the first warning points to the wrong cause? [Share a reproducible example](https://github.com/rpgeeganage/useless_os/issues/new) with the evidence and expected answer. Use synthetic or anonymized data and leave out credentials.
 
-[What we’ve tested](https://github.com/rpgeeganage/useless_os/blob/main/docs/RELEASE_READINESS.md) · [Known limits](https://github.com/rpgeeganage/useless_os/blob/main/docs/LIMITS.md) · [Non-commercial license](https://github.com/rpgeeganage/useless_os/blob/main/LICENSE)
+[What we’ve tested](https://github.com/rpgeeganage/useless_os/blob/v0.1.2/docs/RELEASE_READINESS.md) · [Known limits](https://github.com/rpgeeganage/useless_os/blob/v0.1.2/docs/LIMITS.md) · [Non-commercial license](https://github.com/rpgeeganage/useless_os/blob/v0.1.2/LICENSE)
