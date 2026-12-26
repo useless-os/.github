@@ -7,6 +7,7 @@
 <p align="center">
   <a href="https://useless-os.github.io/#demo"><strong>Try a sample task</strong></a> &nbsp;·&nbsp;
   <a href="https://github.com/rpgeeganage/useless_os"><strong>Source code</strong></a> &nbsp;·&nbsp;
+  <a href="https://useless-os.github.io/how-to/">How-tos</a> &nbsp;·&nbsp;
   <a href="https://useless-os.github.io/skills/">Skills</a> &nbsp;·&nbsp;
   <a href="https://github.com/rpgeeganage/useless_os/blob/main/docs/INDEX.md">Documentation</a> &nbsp;·&nbsp;
   <a href="https://github.com/rpgeeganage/useless_os/releases/latest">Latest release</a>
@@ -20,6 +21,8 @@ Start in a container or on a Debian machine you control. Keep its storage and a 
 
 **Experimental on `main`.** A resident or paired agent can [delegate a job](https://github.com/rpgeeganage/useless_os/blob/main/docs/SOFTWARE_FACTORY.md#delegate-one-job), disconnect and collect the result with `factory.status`.
 
+- [Verify a first job](https://useless-os.github.io/how-to/first-run/). Ask `factory.onboard` for the intended task. Pair once, run the example and reconnect to check cleanup.
+- [Choose the isolation requirement](https://useless-os.github.io/isolation/). A job can request a container, an OpenShell gateway or a Kata microVM. Unavailable routes stop. [Track live tests and physical devices](https://useless-os.github.io/validation/), including pending microVM and Raspberry Pi trials.
 - Start with the [agent task index](https://useless-os.github.io/how-to/tasks.json) and [check access](https://github.com/rpgeeganage/useless_os/blob/main/skills/factory-preflight/SKILL.md). A paired agent can reuse a verified profile. A resident agent loads the device recipe through `skill.read`. Routine jobs need no console.
 - [Follow a refund bug through two attempts](https://useless-os.github.io/#workflow). Ask `factory.discover` for an approved pipeline, then send a goal or proposed files with `factory.execute`. The device rebuilds in a clean sandbox, runs private checks and signs the verified change.
 - [Connect a monitor or specialist](https://github.com/rpgeeganage/useless_os/blob/main/docs/FACTORY_WORKFLOWS.md) for diagnosis, bounded repairs and optional OpenTelemetry logs, metrics and traces. Incident jobs cannot publish. A separately authorized change can open a Git branch or draft pull request.
@@ -27,7 +30,7 @@ Start in a container or on a Debian machine you control. Keep its storage and a 
 - Send an approved Python, Make, Rust, Go or Node.js project to `factory.submit`. [See how a test failure stops the job](https://useless-os.github.io/#openshell).
 - Already have Python code? [Compare the resident and A2C requests](https://useless-os.github.io/#factory-request) for `sandbox.run`.
 
-[One runtime adapts to the hardware](https://github.com/rpgeeganage/useless_os/blob/main/docs/FEATURES.md). A small board can use a remote gateway. Larger hosts can run up to four jobs across enrollments. Choose [Docker, OpenShell or the optional Kata adapter](https://github.com/rpgeeganage/useless_os/blob/main/docs/OPENSHELL.md). Physical Pi boot and live Kata execution remain unverified.
+[One runtime adapts to the hardware](https://github.com/rpgeeganage/useless_os/blob/main/docs/FEATURES.md). A small board can use a remote gateway. Larger hosts can run up to four jobs across enrollments. Use the [runtime setup guide](https://github.com/rpgeeganage/useless_os/blob/main/docs/OPENSHELL.md) to prepare approved profiles.
 
 The device handles sandbox cleanup. Supplied Python and model generation require explicit opt-in. You can also ask `factory.plan` how to add a role from `SKILL.md` or install a reviewed worker.
 
