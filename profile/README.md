@@ -16,11 +16,15 @@
 
 Start in a container or on a Debian machine you control. Keep its storage and a named caller can reconnect to its files. Core runs direct tools without a model. For delegated reasoning, configure a provider or build the Local image.
 
-### Bring in another agent
+### Agent software factory
 
-“Can I add a reviewer?” On `main`, ask `factory.plan`. Give the computer a `SKILL.md` to define a role, choose a reviewed worker or build one from an approved repository.
+**Experimental on `main`.** A resident or paired agent can [delegate a job](https://github.com/rpgeeganage/useless_os/blob/main/docs/SOFTWARE_FACTORY.md#delegate-one-job), disconnect and collect the result with `factory.status`.
 
-The experimental [software factory](https://github.com/rpgeeganage/useless_os/blob/main/docs/SOFTWARE_FACTORY.md) can provision an [OpenShell sandbox](https://github.com/rpgeeganage/useless_os/blob/main/docs/OPENSHELL.md), build a Python or Make project and run its tests. Only a passing project can be installed. [Compare a passing and failing run](https://useless-os.github.io/#openshell).
+- Give `factory.solve` a Python goal, tests and an expected answer. A configured model can write the worker and make one correction. The device returns source only after the checks pass.
+- Send an approved Python or Make project to `factory.submit`. [See how a test failure stops the job](https://useless-os.github.io/#openshell).
+- Already have Python code? [Compare the resident and A2C requests](https://useless-os.github.io/#factory-request) for `sandbox.run`.
+
+Each attempt uses a fresh [OpenShell sandbox](https://github.com/rpgeeganage/useless_os/blob/main/docs/OPENSHELL.md). The device handles cleanup. Supplied Python and model generation require explicit opt-in. You can also ask `factory.plan` how to add a role from `SKILL.md` or install a reviewed worker.
 
 Managed builds require a configured gateway. Native workers share the service account’s permissions. [Check what’s available](https://github.com/rpgeeganage/useless_os/blob/main/docs/CURRENT_STATUS.md) before choosing a build.
 
