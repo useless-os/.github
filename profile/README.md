@@ -18,9 +18,11 @@ Start in a container or on a Debian machine you control. Keep its storage and a 
 
 ### Bring in another agent
 
-“Can I add a reviewer?” On `main`, ask `factory.plan`. Give the computer a `SKILL.md` to define a role or a repository URL to find a reviewed worker. Your agent can install it, send a task and verify the result.
+“Can I add a reviewer?” On `main`, ask `factory.plan`. Give the computer a `SKILL.md` to define a role, choose a reviewed worker or build one from an approved repository.
 
-The [software factory](https://github.com/rpgeeganage/useless_os/blob/main/docs/SOFTWARE_FACTORY.md) is experimental. Repository workers need a matching device catalog entry. Native workers share the service account’s permissions. OpenShell requires a separately configured sandbox. [Check what’s available](https://github.com/rpgeeganage/useless_os/blob/main/docs/CURRENT_STATUS.md) before choosing a build.
+The experimental [software factory](https://github.com/rpgeeganage/useless_os/blob/main/docs/SOFTWARE_FACTORY.md) can provision an [OpenShell sandbox](https://github.com/rpgeeganage/useless_os/blob/main/docs/OPENSHELL.md), build a Python or Make project and run its tests. Only a passing project can be installed. [Compare a passing and failing run](https://useless-os.github.io/#openshell).
+
+Managed builds require a configured gateway. Native workers share the service account’s permissions. [Check what’s available](https://github.com/rpgeeganage/useless_os/blob/main/docs/CURRENT_STATUS.md) before choosing a build.
 
 ### Give your agent a computer
 
