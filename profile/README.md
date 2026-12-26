@@ -36,7 +36,7 @@ The device handles sandbox cleanup. Supplied Python and model generation require
 
 [Browse the factory how-tos](https://useless-os.github.io/how-to/). Try a [local model and two A2A specialists](https://useless-os.github.io/how-to/model/), [verify a signed change offline](https://useless-os.github.io/how-to/evidence/), [recover an interrupted check](https://useless-os.github.io/how-to/recovery/) or [trace a job](https://useless-os.github.io/how-to/observability/). The [GitHub guide](https://useless-os.github.io/how-to/github/) marks the optional live publication step.
 
-Use the [software factory skill](https://github.com/rpgeeganage/useless_os/blob/main/skills/software-factory/SKILL.md) to choose a job and verify its result. In the [Factory console](https://github.com/rpgeeganage/useless_os/blob/main/docs/GUIDE.md#monitor-the-factory), operators can see which stage failed, check the runtime, open dashboards and retry cleanup.
+Use the [software factory skill](https://github.com/rpgeeganage/useless_os/blob/main/skills/software-factory/SKILL.md) to choose a job and verify its result. In the [Factory console](https://github.com/rpgeeganage/useless_os/blob/main/docs/GUIDE.md#monitor-the-factory), operators can check a specific runtime, open dashboards, confirm cleanup and distinguish failed tests from delayed telemetry.
 
 Managed builds require a configured runtime. Native workers share the service account’s permissions. [Check what’s available](https://github.com/rpgeeganage/useless_os/blob/main/docs/CURRENT_STATUS.md) before choosing a build.
 
