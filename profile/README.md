@@ -24,9 +24,11 @@ Start in a container or on a Debian machine you control. Keep its storage and a 
 - Send an approved Python or Make project to `factory.submit`. [See how a test failure stops the job](https://useless-os.github.io/#openshell).
 - Already have Python code? [Compare the resident and A2C requests](https://useless-os.github.io/#factory-request) for `sandbox.run`.
 
-Each attempt uses a fresh [OpenShell sandbox](https://github.com/rpgeeganage/useless_os/blob/main/docs/OPENSHELL.md). The device handles cleanup. Supplied Python and model generation require explicit opt-in. You can also ask `factory.plan` how to add a role from `SKILL.md` or install a reviewed worker.
+Each attempt uses a fresh [sandbox on Docker or OpenShell](https://github.com/rpgeeganage/useless_os/blob/main/docs/OPENSHELL.md). The device handles cleanup. Supplied Python and model generation require explicit opt-in. You can also ask `factory.plan` how to add a role from `SKILL.md` or install a reviewed worker.
 
-Managed builds require a configured gateway. Native workers share the service account’s permissions. [Check what’s available](https://github.com/rpgeeganage/useless_os/blob/main/docs/CURRENT_STATUS.md) before choosing a build.
+Use the [software factory skill](https://github.com/rpgeeganage/useless_os/blob/main/skills/software-factory/SKILL.md) to choose a job and verify its result. In the [Factory console](https://github.com/rpgeeganage/useless_os/blob/main/docs/GUIDE.md#monitor-the-factory), operators can see which stage failed, check the runtime, open dashboards and retry cleanup.
+
+Managed builds require a configured runtime. Native workers share the service account’s permissions. [Check what’s available](https://github.com/rpgeeganage/useless_os/blob/main/docs/CURRENT_STATUS.md) before choosing a build.
 
 ### Give your agent a computer
 
@@ -41,7 +43,7 @@ Managed builds require a configured gateway. Native workers share the service ac
 
 A camera disconnects during a test. Five minutes later the test stops. Would you replace the camera?
 
-[Try the guided console](https://useless-os.github.io/#demo) and check the log. Try the second run to see when the only honest answer is “unknown.” The demo uses the device’s Talk and Files views with scripted responses and public test data. [Compare direct tools and delegation](https://useless-os.github.io/#paths) on the same log.
+[Try the guided console](https://useless-os.github.io/#demo) and check the log. Try the second run to see when the only honest answer is “unknown.” The demo uses the device’s Talk, Factory and Files views with scripted responses, sample jobs and public test data. [Compare direct tools and delegation](https://useless-os.github.io/#paths) on the same log.
 
 Have a small log where the first warning points to the wrong cause? [Share a reproducible example](https://github.com/rpgeeganage/useless_os/issues/new) with the evidence and expected answer. Use synthetic or anonymized data and leave out credentials.
 
