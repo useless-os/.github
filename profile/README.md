@@ -20,11 +20,15 @@ Start in a container or on a Debian machine you control. Keep its storage and a 
 
 **Experimental on `main`.** A resident or paired agent can [delegate a job](https://github.com/rpgeeganage/useless_os/blob/main/docs/SOFTWARE_FACTORY.md#delegate-one-job), disconnect and collect the result with `factory.status`.
 
+- [Follow a refund bug through two attempts](https://useless-os.github.io/#workflow). Ask `factory.discover` for an approved pipeline, then send a goal or proposed files with `factory.execute`. The device rebuilds in a clean sandbox, runs private checks and signs the verified change.
+- [Connect a monitor or specialist](https://github.com/rpgeeganage/useless_os/blob/main/docs/FACTORY_WORKFLOWS.md) for diagnosis, bounded repairs and optional OpenTelemetry logs. Incident jobs cannot publish. A separately authorized change can open a Git branch or draft pull request.
 - Give `factory.solve` a Python goal, tests and an expected answer. A configured model can write the worker and make one correction. The device returns source only after the checks pass.
 - Send an approved Python or Make project to `factory.submit`. [See how a test failure stops the job](https://useless-os.github.io/#openshell).
 - Already have Python code? [Compare the resident and A2C requests](https://useless-os.github.io/#factory-request) for `sandbox.run`.
 
-Each attempt uses a fresh [sandbox on Docker or OpenShell](https://github.com/rpgeeganage/useless_os/blob/main/docs/OPENSHELL.md). The device handles cleanup. Supplied Python and model generation require explicit opt-in. You can also ask `factory.plan` how to add a role from `SKILL.md` or install a reviewed worker.
+[One runtime adapts to the hardware](https://github.com/rpgeeganage/useless_os/blob/main/docs/FEATURES.md). A small board can use a remote gateway. Larger hosts can run up to four jobs across enrollments. Choose [Docker, OpenShell or the optional Kata adapter](https://github.com/rpgeeganage/useless_os/blob/main/docs/OPENSHELL.md). Physical Pi boot and live Kata execution remain unverified.
+
+The device handles sandbox cleanup. Supplied Python and model generation require explicit opt-in. You can also ask `factory.plan` how to add a role from `SKILL.md` or install a reviewed worker.
 
 Use the [software factory skill](https://github.com/rpgeeganage/useless_os/blob/main/skills/software-factory/SKILL.md) to choose a job and verify its result. In the [Factory console](https://github.com/rpgeeganage/useless_os/blob/main/docs/GUIDE.md#monitor-the-factory), operators can see which stage failed, check the runtime, open dashboards and retry cleanup.
 
@@ -47,4 +51,4 @@ A camera disconnects during a test. Five minutes later the test stops. Would you
 
 Have a small log where the first warning points to the wrong cause? [Share a reproducible example](https://github.com/rpgeeganage/useless_os/issues/new) with the evidence and expected answer. Use synthetic or anonymized data and leave out credentials.
 
-[What we’ve tested](https://github.com/rpgeeganage/useless_os/blob/main/docs/RELEASE_READINESS.md) · [Known limits](https://github.com/rpgeeganage/useless_os/blob/main/docs/LIMITS.md) · [Non-commercial license](https://github.com/rpgeeganage/useless_os/blob/main/LICENSE)
+[What we’ve tested](https://github.com/rpgeeganage/useless_os/blob/main/docs/CURRENT_STATUS.md) · [Known limits](https://github.com/rpgeeganage/useless_os/blob/main/docs/LIMITS.md) · [Non-commercial license](https://github.com/rpgeeganage/useless_os/blob/main/LICENSE)
