@@ -21,6 +21,8 @@ Start in a container or on a Debian machine you control. Keep its storage and a 
 
 **Experimental on `main`.** A resident or paired agent can [delegate a job](https://github.com/rpgeeganage/useless_os/blob/main/docs/SOFTWARE_FACTORY.md#delegate-one-job), disconnect and collect the result with `factory.status`.
 
+- [Run a factory program](https://useless-os.github.io/how-to/program/). Give Useless OS one goal across approved projects. It can coordinate builders and reviewers, verify a change and [advance a checked release](https://useless-os.github.io/how-to/rollout/).
+- [Export scoped metrics](https://useless-os.github.io/how-to/metrics/) as JSON or Prometheus gauges. Track queue times, retries, cleanup and rollout health.
 - [Verify a first job](https://useless-os.github.io/how-to/first-run/). Ask `factory.onboard` for the intended task. Pair once, run the example and reconnect to check cleanup.
 - [Choose the isolation requirement](https://useless-os.github.io/isolation/). A job can request a container, an OpenShell gateway, gVisor or a Kata microVM. Unavailable routes stop. [Track live tests and physical devices](https://useless-os.github.io/validation/), including pending microVM and Raspberry Pi trials.
 - Start with the [agent task index](https://useless-os.github.io/how-to/tasks.json) and [check access](https://github.com/rpgeeganage/useless_os/blob/main/skills/factory-preflight/SKILL.md). A paired agent can reuse a verified profile. A resident agent loads the device recipe through `skill.read`. Routine jobs need no console.
